@@ -1,0 +1,14 @@
+/Users/mac/Documents/Portfolio/Backend/C#/W3Schools-Practice/W3Schools-Practice/bin/Debug/net10.0/W3Schools-Practice
+/Users/mac/Documents/Portfolio/Backend/C#/W3Schools-Practice/W3Schools-Practice/bin/Debug/net10.0/W3Schools-Practice.deps.json
+/Users/mac/Documents/Portfolio/Backend/C#/W3Schools-Practice/W3Schools-Practice/bin/Debug/net10.0/W3Schools-Practice.runtimeconfig.json
+/Users/mac/Documents/Portfolio/Backend/C#/W3Schools-Practice/W3Schools-Practice/bin/Debug/net10.0/W3Schools-Practice.dll
+/Users/mac/Documents/Portfolio/Backend/C#/W3Schools-Practice/W3Schools-Practice/bin/Debug/net10.0/W3Schools-Practice.pdb
+/Users/mac/Documents/Portfolio/Backend/C#/W3Schools-Practice/W3Schools-Practice/obj/Debug/net10.0/W3Schools-Practice.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Documents/Portfolio/Backend/C#/W3Schools-Practice/W3Schools-Practice/obj/Debug/net10.0/W3Schools-Practice.AssemblyInfoInputs.cache
+/Users/mac/Documents/Portfolio/Backend/C#/W3Schools-Practice/W3Schools-Practice/obj/Debug/net10.0/W3Schools-Practice.AssemblyInfo.cs
+/Users/mac/Documents/Portfolio/Backend/C#/W3Schools-Practice/W3Schools-Practice/obj/Debug/net10.0/W3Schools-Practice.csproj.CoreCompileInputs.cache
+/Users/mac/Documents/Portfolio/Backend/C#/W3Schools-Practice/W3Schools-Practice/obj/Debug/net10.0/W3Schools-Practice.dll
+/Users/mac/Documents/Portfolio/Backend/C#/W3Schools-Practice/W3Schools-Practice/obj/Debug/net10.0/refint/W3Schools-Practice.dll
+/Users/mac/Documents/Portfolio/Backend/C#/W3Schools-Practice/W3Schools-Practice/obj/Debug/net10.0/W3Schools-Practice.pdb
+/Users/mac/Documents/Portfolio/Backend/C#/W3Schools-Practice/W3Schools-Practice/obj/Debug/net10.0/W3Schools-Practice.genruntimeconfig.cache
+/Users/mac/Documents/Portfolio/Backend/C#/W3Schools-Practice/W3Schools-Practice/obj/Debug/net10.0/ref/W3Schools-Practice.dll
