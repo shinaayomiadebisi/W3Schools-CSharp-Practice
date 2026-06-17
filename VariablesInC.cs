@@ -42,7 +42,7 @@ namespace VariablesInC
         Console.WriteLine(number);
       }
 
-      int[] evenNumbers = {2, 4, 6, 8, 10};
+      int[] evenNumbers = {2, 4, 6, 8, 10, 11};
       int sum = 0;
       foreach (int item in evenNumbers)
       {
