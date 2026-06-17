@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("W3Schools-Practice")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+beed7ff3fc2bfbf20198c725ffb7d31d7c3c51bd")]
 [assembly: System.Reflection.AssemblyProductAttribute("W3Schools-Practice")]
 [assembly: System.Reflection.AssemblyTitleAttribute("W3Schools-Practice")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
